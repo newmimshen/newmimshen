@@ -60,7 +60,7 @@
 
 
 ## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=newmimshen&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=newmimshen)](https://github.com/stats-organization/github-stats-extended)
 
 
 <br/>  
