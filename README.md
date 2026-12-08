@@ -60,8 +60,7 @@
 
 
 ## Github Stats  
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=newmimshen)](https://github.com/stats-organization/github-stats-extended)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=newmimshen&layout=compact&hide_title=true&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=newmimshen&layout=compact&hide_title=true&langs_count=4&theme=dark_github)
 
 <br/>  
 
