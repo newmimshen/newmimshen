@@ -1,5 +1,7 @@
-<div align="center">### Hi, I’m @newmimshen
-👀 my first Github acc was [@mmdshen](https://github.com/MMDShen/), I lost its 2fa</div>  
+###  Hi, I’m @newmimshen
+
+  
+👀 my first Github acc was [@mmdshen](https://github.com/MMDShen/), I lost its 2fa
   
 
 <br/>  
