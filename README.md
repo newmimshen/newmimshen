@@ -29,6 +29,17 @@ https://resource-pressure-dashboard.onrender.com/
   </tr>
 </table>
 
+- personal wiki:
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/personal wiki.png" alt="personal wiki" width="300" /><br />
+      <b>landing page</b>
+    </td>
+  </tr>
+</table>
+
+
 ## My Skill Set  
 <table align="center"><tr><td valign="top" width="33%">
 
