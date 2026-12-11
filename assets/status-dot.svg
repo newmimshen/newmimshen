@@ -1,9 +1,7 @@
 <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://w3.org">
-  <!-- Outer pulsing ring -->
   <circle cx="12" cy="12" r="6" fill="#2ea043" opacity="0.75">
     <animate attributeName="r" from="6" to="11" dur="1.5s" begin="0s" repeatCount="indefinite" />
     <animate attributeName="opacity" from="0.75" to="0" dur="1.5s" begin="0s" repeatCount="indefinite" />
   </circle>
-  <!-- Solid inner dot -->
   <circle cx="12" cy="12" r="6" fill="#2ea043" />
 </svg>
