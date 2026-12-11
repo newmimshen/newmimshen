@@ -6,6 +6,15 @@
 
 <br/>  
 
+## Live Projects / on Render & Cloudflare
+
+- Mini Shop:
+https://mini-shop-demo.onrender.com/
+
+- Resource Pressure Dashboard:
+https://resource-pressure-dashboard.onrender.com/
+
+
 
 ## My Skill Set  
 <table align="center"><tr><td valign="top" width="33%">
