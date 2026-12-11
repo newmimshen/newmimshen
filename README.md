@@ -15,7 +15,7 @@ https://mini-shop-demo.onrender.com/
 https://resource-pressure-dashboard.onrender.com/
 
 ## Personal Projects(private repos)
-- Multi platforms CRM:
+- Multi Platforms CRM:
 <table>
   <tr>
     <td align="center">
@@ -29,7 +29,7 @@ https://resource-pressure-dashboard.onrender.com/
   </tr>
 </table>
 
-- personal wiki:
+- Personal Wiki:
 <table>
   <tr>
     <td align="center">
