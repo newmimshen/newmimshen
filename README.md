@@ -16,7 +16,7 @@ https://resource-pressure-dashboard.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/resource-pressure-dashboard</b></sub></br></br>
 
 ## Personal Projects(private repos)
-- Multi Platforms CRM:
+- CRM:
 <table>
   <tr>
     <td align="center">
