@@ -7,12 +7,13 @@
 <br/>  
 
 ## Live Projects / on Render & Cloudflare
-
 - Mini Shop:
-https://mini-shop-demo.onrender.com/
+https://mini-shop-demo.onrender.com/ </br>
+<sub><b>Github: https://github.com/newmimshen/Mini-Shop</b></sub></br></br>
 
 - Resource Pressure Dashboard:
-https://resource-pressure-dashboard.onrender.com/
+https://resource-pressure-dashboard.onrender.com/ </br>
+<sub><b>Github: https://github.com/newmimshen/resource-pressure-dashboard</b></sub></br></br>
 
 ## Personal Projects(private repos)
 - Multi Platforms CRM:
