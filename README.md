@@ -7,7 +7,7 @@
 <br/>  
 
 ## Live Projects / on Render & Cloudflare
-- Mini Shop :green_circle::
+- Mini Shop   <img src="./assets/status-dot.svg" width="14" height="14" align="absmiddle" alt="Active Status" />:
 https://mini-shop-demo.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/Mini-Shop</b></sub></br></br>
 
