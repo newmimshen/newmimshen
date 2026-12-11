@@ -14,7 +14,8 @@ https://mini-shop-demo.onrender.com/
 - Resource Pressure Dashboard:
 https://resource-pressure-dashboard.onrender.com/
 
-
+## Personal Projects(private repos)
+- several platforms CRM:
 
 ## My Skill Set  
 <table align="center"><tr><td valign="top" width="33%">
