@@ -7,11 +7,11 @@
 <br/>  
 
 ## Live Projects / on Render & Cloudflare
-- Mini Shop   <img src="./assets/status-dot.svg" width="14" height="14" align="absmiddle" alt="Active Status" />:
+- Mini Shop  ![Online](https://img.shields.io/badge/status-online-brightgreen):
 https://mini-shop-demo.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/Mini-Shop</b></sub></br></br>
 
-- Resource Pressure Dashboard :green_circle::
+- Resource Pressure Dashboard ![Online](https://img.shields.io/badge/status-online-brightgreen):
 https://resource-pressure-dashboard.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/resource-pressure-dashboard</b></sub></br></br>
 
