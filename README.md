@@ -16,6 +16,18 @@ https://resource-pressure-dashboard.onrender.com/
 
 ## Personal Projects(private repos)
 - Multi platforms CRM:
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/landing page.png" alt="landing page" width="300" /><br />
+      <b>landing page</b>
+    </td>
+    <td align="center">
+      <img src="assets/panel.png" alt="panel" width="300" /><br />
+      <b>panel</b>
+    </td>
+  </tr>
+</table>
 
 ## My Skill Set  
 <table align="center"><tr><td valign="top" width="33%">
