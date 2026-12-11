@@ -7,11 +7,11 @@
 <br/>  
 
 ## Live Projects / on Render & Cloudflare
-- Mini Shop:
+- Mini Shop :green_circle::
 https://mini-shop-demo.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/Mini-Shop</b></sub></br></br>
 
-- Resource Pressure Dashboard:
+- Resource Pressure Dashboard :green_circle::
 https://resource-pressure-dashboard.onrender.com/ </br>
 <sub><b>Github: https://github.com/newmimshen/resource-pressure-dashboard</b></sub></br></br>
 
