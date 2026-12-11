@@ -33,7 +33,7 @@ https://resource-pressure-dashboard.onrender.com/
 <table>
   <tr>
     <td align="center">
-      <img src="assets/personal wiki.png" alt="personal wiki" width="300" /><br />
+      <img src="assets/personalwiki.png" alt="personal wiki" width="300" /><br />
       <b>landing page</b>
     </td>
   </tr>
